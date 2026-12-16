@@ -6,6 +6,8 @@ updates:
     schedule:
       interval: "weekly"
       day: "monday"
+    cooldown:
+      default-days: 10
     ignore:
       - dependency-name: "eslint*"
       - dependency-name: "*"
